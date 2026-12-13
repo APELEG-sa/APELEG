@@ -2297,7 +2297,7 @@ code {
 }
 
 .demo-footer {
-  padding: 1rem 0 5rem;
+  padding: 1rem 0 1rem;
   border-top: 1px solid var(--line);
   background: var(--sage-2);
   color: var(--muted);
