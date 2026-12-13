@@ -2537,7 +2537,7 @@ code {
 @media (max-width: 560px) {
   .demo-ribbon {
     right: 0.6rem;
-    top: calc(var(--header-h) + 1px);
+    top: calc(var(--header-h) + 30px);
     font-size: 0.58rem;
   }
 
